@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Leave Us a Quick Review!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .container {
+      max-width: 420px;
+      margin: 50px auto;
+      padding: 32px 24px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 3px 20px rgba(0,0,0,0.07);
+    }
+    .logo-img {
+      width: 180px;
+      margin-bottom: 24px;
+      margin-top: -30px;
+      border-radius: 14px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.13);
+    }
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+    p {
+      margin-bottom: 22px;
+      color: #555;
+      font-size: 1.1rem;
+    }
+    .review-btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      margin: 12px 0;
+      font-size: 1.12rem;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .google { background: #4285F4; }
+    .google:hover { background: #3367d6; }
+    .gmap { background: #34A853; }
+    .gmap:hover { background: #25763b; }
+    .facebook { background: #1877F3; }
+    .facebook:hover { background: #1558b0; }
+    .instagram { background: #c32aa3; }
+    .instagram:hover { background: #a0288a; }
+    .justdial { background: #f37121; }
+    .justdial:hover { background: #be560c; }
+    @media (max-width:500px) {
+      .container { padding: 20px 8px; }
+      .logo-img { width: 130px; }
+      h2 { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="IMG_20250731_033707_379.jpeg" alt="Myra's Logo" class="logo-img"/>
+    <h2>✍️ Leave us a quick review!</h2>
+    <p>Choose any platform you like:</p>
+    <a class="review-btn google" href="YOUR_GOOGLE_REVIEW_LINK" target="_blank">⭐ Google Reviews</a>
+    <a class="review-btn gmap" href="https://maps.app.goo.gl/QMP9sCnPDpSkjQsL9" target="_blank">🗺️ Google Maps Location</a>
+    <a class="review-btn facebook" href="https://www.facebook.com/share/158HiiMhhze/" target="_blank">👍 Facebook</a>
+    <a class="review-btn instagram" href="https://www.instagram.com/myras.hairandbeauty?igsh=ZmlmOG43MjR0ajV2" target="_blank">📸 Instagram Post</a>
+    <a class="review-btn justdial" href="https://jsdl.in/DT-49QAQGIDJME" target="_blank">📞 JustDial</a>
+  </div>
+</body>
+</html>
